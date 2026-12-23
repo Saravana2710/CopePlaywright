@@ -1,0 +1,17 @@
+{
+  "name": "copeplaywright",
+  "version": "1.0.0",
+  "description": "Cope Playwright",
+  "main": "index.js",
+  "scripts": {},
+  "keywords": [
+    "playwright"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12"
+  }
+}

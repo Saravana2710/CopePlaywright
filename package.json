@@ -1,9 +1,13 @@
 {
   "name": "copeplaywright",
   "version": "1.0.0",
-  "description": "Cope Playwright",
+  "description": "git init",
   "main": "index.js",
-  "scripts": {},
+  "scripts": {
+    "democ": "npx playwright test tests/demo/kata.spec.ts --project=chromium --headed",
+    "demof": "npx playwright test tests/demo/kata.spec.ts --project=firefox --headed",
+    "login": "npx playwright test tests/functional/login.spec.ts --project=firefox --headed"
+  },
   "keywords": [
     "playwright"
   ],

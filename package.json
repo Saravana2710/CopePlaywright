@@ -7,7 +7,7 @@
     "democ": "npx playwright test tests/demo/kata.spec.ts --project=chromium --headed",
     "demof": "npx playwright test tests/demo/kata.spec.ts --project=firefox --headed",
     "login": "npx playwright test tests/functional/login.spec.ts --project=firefox --headed",
-    "demobookc": "npx playwright test tests/functional/bookappointment.spec.ts --project=chromium --headed"
+    "demobookc": "npx playwright test tests/functional/bookappointment.spec.ts --project=chromium"
   },
   "keywords": [
     "playwright"
